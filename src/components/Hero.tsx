@@ -1,9 +1,5 @@
-import { Briefcase, FolderOpen, Linkedin, Youtube } from 'lucide-react';
+import { FolderOpen, Linkedin, Youtube } from 'lucide-react';
 export function Hero() {
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    element?.scrollIntoView({ behavior: 'smooth' });
-  };
 
   return (
     <section className="relative bg-gradient-to-br from-blue-50 via-white to-slate-50 pt-24 pb-20 px-4 sm:px-6 lg:px-8">
@@ -57,13 +53,6 @@ export function Hero() {
             Connect on LinkedIn
           </a>
 
-          <button
-            onClick={() => scrollToSection('jobs')}
-            className="group inline-flex items-center gap-2 bg-slate-800 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-slate-900 transition-all shadow-lg hover:shadow-xl hover:scale-105"
-          >
-            <Briefcase className="w-6 h-6" />
-            Job Openings
-          </button>
         </div>
       </div>
     </section>
