@@ -19,7 +19,7 @@ export function Hero() {
         </p>
 
         <p className="text-lg sm:text-xl text-gray-700 mb-10 max-w-3xl mx-auto leading-relaxed">
-          Helping students build strong technical foundations, prepare for interviews, and stay updated with real job & internship opportunities through practical content and trainings.
+          Helping students build strong technical foundations and prepare for interviews through practical content and trainings.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

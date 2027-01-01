@@ -13,7 +13,7 @@ export function Community() {
         </h2>
 
         <p className="text-xl mb-10 text-blue-100 leading-relaxed max-w-2xl mx-auto">
-          Connect with thousands of students preparing for placements. Get daily job alerts, interview tips, and DSA resources directly in your feed.
+          Connect with thousands of students preparing for placements. Get interview tips, DSA resources, and channel updates directly in your feed.
         </p>
 
         <a

@@ -12,11 +12,11 @@ export function About() {
           </p>
 
           <p className="text-lg text-gray-700 leading-relaxed mb-4">
-            Through my <span className="font-semibold text-red-600">YouTube channel with 6K+ subscribers</span>, I share Data Structures & Algorithms tutorials, Computer Science Fundamentals, interview experiences, and daily job & internship opportunities to help you land your dream role.
+            Through my <span className="font-semibold text-red-600">YouTube channel with 6K+ subscribers</span>, I share Data Structures & Algorithms tutorials, Computer Science Fundamentals, interview experiences, and data engineering concepts to help you land your dream role.
           </p>
 
           <p className="text-lg text-gray-700 leading-relaxed">
-            Whether you're preparing for placements, learning DSA, CS-Fundamentals or looking for the latest tech opportunities, I'm here to guide you every step of the way. Let's grow together!
+            Whether you're preparing for placements, learning DSA, or CS fundamentals, I'm here to guide you every step of the way. Let's grow together!
           </p>
         </div>
       </div>
